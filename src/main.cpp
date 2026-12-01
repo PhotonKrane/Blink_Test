@@ -6,11 +6,12 @@
 
 //Variáveis globais
 bool state = false;
-int millis_passado = millis(), millis_futuro;
+unsigned long millis_passado, millis_futuro;
 
 void setup() {
-  //Configura o pino do LED como saída
-  pinMode(PIN_LED, OUTPUT);
+  pinMode(PIN_LED, OUTPUT);//Configura o pino do LED como saída
+
+  millis_passado = millis(); //Inicializa a variável com o tempo atual
 }
 
 void loop() {
