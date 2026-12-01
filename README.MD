@@ -4,6 +4,28 @@ Projeto simples para voltar ao ramo de sistemas embarcados com PlatformIO para a
 
 O LED integrado da placa, conectado ao pino **GPIO 2**, alterna entre ligado e desligado a cada 1 segundo.
 
+## Funcionamento
+
+O programa usa `millis()` ao invés de `delay` para controlar o tempo sem bloquear a execução do `loop()`. Essa função retorna há quanto tempo o microcontrolador está ligado, em milissegundos.
+
+Os valores retornados por `millis()` são armazenados em variáveis do tipo `unsigned long`. Esse tipo guarda números inteiros sem sinal e é adequado ao intervalo de tempo fornecido pela função.
+
+```c++
+unsigned long tempoAnterior = 0;
+const unsigned long intervalo = 1000;
+
+void loop() {
+  unsigned long tempoAtual = millis();
+
+  if (tempoAtual - tempoAnterior >= intervalo) {
+    tempoAnterior = tempoAtual;
+    // Executa a ação desejada
+  }
+}
+```
+
+Como `millis()` retorna um valor que volta a zero após atingir o limite do `unsigned long`, a comparação por subtração (`tempoAtual - tempoAnterior`) continua funcionando mesmo nesse reinício.
+
 ## Requisitos
 
 - [Visual Studio Code](https://code.visualstudio.com/)
