@@ -1,6 +1,6 @@
 # Blink Test
 
-Projeto simples de exemplo para a placa **Wemos D1 Uno32**, utilizando PlatformIO e Arduino Framework.
+Projeto simples para voltar ao ramo de sistemas embarcados com PlatformIO para a placa **Wemos D1 Uno32**, utilizando PlatformIO e Arduino Framework.
 
 O LED integrado da placa, conectado ao pino **GPIO 2**, alterna entre ligado e desligado a cada 1 segundo.
 
