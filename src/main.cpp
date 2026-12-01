@@ -18,7 +18,7 @@ void loop() {
   millis_futuro = millis();
   
   //Verifica se se passou 1 segundo desde a última mudança de estado do LED
-  if(millis_futuro == millis_passado + 1000) {
+  if(millis_futuro >= millis_passado + 1000) {
     //Altera o estado do LED (ligado/desligado) e atualiza o tempo passado
     digitalWrite(PIN_LED, state = !state);
     millis_passado = millis_futuro;
