@@ -33,6 +33,11 @@ Como `millis()` retorna um valor que volta a zero após atingir o limite do `uns
 - Placa Wemos D1 Uno32
 - Cabo USB
 
+- Baixe o PlatformIO para usar os comandos:
+```bash
+pip install -U platformio
+```
+
 ## Como executar
 
 1. Abra o projeto no Visual Studio Code.
